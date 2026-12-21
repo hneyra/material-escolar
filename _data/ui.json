@@ -1,0 +1,149 @@
+{
+ "es": {
+  "name": "Español",
+  "site": "Material de 6.º grado",
+  "h1": "Mira el video, estudia el cuaderno y practica con las fichas.",
+  "lead": "Material gratuito de Ciencias y Matemáticas para 6.º grado. Elige un cuaderno.",
+  "home_desc": "Videos, cuadernos de estudio y fichas con soluciones para 6.º grado: el esqueleto, fracciones, coordenadas, respiración y circulación.",
+  "grade": "6.º grado",
+  "how": "Cómo estudiar un tema",
+  "steps": [
+   [
+    "Mira el video",
+    "Dura unos 15 minutos y hace preguntas. Pausa y responde antes de ver la solución."
+   ],
+   [
+    "Estudia el cuaderno",
+    "Repasa cada capítulo con explicaciones, ejercicios y una prueba de práctica."
+   ],
+   [
+    "Practica con las fichas",
+    "Tienen teoría, ejemplos resueltos y ejercicios de tres niveles. Las soluciones están al final."
+   ]
+  ],
+  "back": "Todos los cuadernos",
+  "play": "Ver el video",
+  "yt": "El video se carga desde YouTube al pulsarlo.",
+  "open_yt": "Abrir en YouTube",
+  "chapters": "Capítulos",
+  "soon": "Este video se publicará pronto. Ya puedes usar las fichas.",
+  "sheet": "Fichas de práctica",
+  "sheet_p": "Teoría, ejemplos resueltos, ejercicios y soluciones.",
+  "download": "Abrir PDF",
+  "pages": "páginas",
+  "book": "Cuaderno de estudio",
+  "book_p": "Reúne todo el tema: explicaciones, ejercicios, prueba de práctica, glosario y soluciones.",
+  "a4": "Abrir en A4",
+  "a3": "Imprimir como librito (A3)",
+  "a3_p": "Imprime en A3 por las dos caras, girando por el borde corto. Dobla las hojas por la mitad y engrápalas.",
+  "extra_p": "Ejercicios como los del examen, resueltos paso a paso.",
+  "note": "Las imágenes están hechas con IA y la voz es sintética. Los esquemas y las figuras se dibujan con medidas exactas.",
+  "source": "Orientado en:",
+  "langs": "Idioma",
+  "skip": "Ir al contenido",
+  "notfound": "Esta página no existe.",
+  "gohome": "Ver todos los cuadernos",
+  "lic": [
+   "Las fichas, los cuadernos, los textos y las imágenes de esta web tienen licencia",
+   "Puedes imprimirlos, compartirlos y adaptarlos sin fines comerciales si citas «Material escolar, hneyra.github.io/material-escolar» y usas la misma licencia. Los videos de YouTube no están incluidos."
+  ]
+ },
+ "de": {
+  "name": "Deutsch",
+  "site": "Material für Klasse 6",
+  "h1": "Schau das Video, lerne mit dem Heft und übe mit den Arbeitsblättern.",
+  "lead": "Kostenloses Material für NaWi, Biologie und Mathe in Klasse 6. Such dir ein Heft aus.",
+  "home_desc": "Lernvideos, Lernhefte und Arbeitsblätter mit Lösungen für Klasse 6: Skelett, Brüche, Koordinaten, Atmung und Blutkreislauf.",
+  "grade": "Klasse 6",
+  "how": "So lernst du ein Thema",
+  "steps": [
+   [
+    "Schau das Video",
+    "Es dauert etwa 15 Minuten und stellt dir Fragen. Drück auf Pause und antworte, bevor die Lösung kommt."
+   ],
+   [
+    "Lerne mit dem Heft",
+    "Wiederhole jedes Kapitel mit Erklärungen, Aufgaben und einer Übungsarbeit."
+   ],
+   [
+    "Übe mit den Arbeitsblättern",
+    "Sie haben Theorie, gelöste Beispiele und Aufgaben in drei Stufen. Die Lösungen stehen am Ende."
+   ]
+  ],
+  "back": "Alle Hefte",
+  "play": "Video ansehen",
+  "yt": "Das Video wird erst beim Anklicken von YouTube geladen.",
+  "open_yt": "Auf YouTube öffnen",
+  "chapters": "Kapitel",
+  "soon": "Dieses Video erscheint bald. Die Arbeitsblätter kannst du schon benutzen.",
+  "sheet": "Arbeitsblätter",
+  "sheet_p": "Theorie, gelöste Beispiele, Aufgaben und Lösungen.",
+  "download": "PDF öffnen",
+  "pages": "Seiten",
+  "book": "Lernheft",
+  "book_p": "Das ganze Thema in einem Heft: Erklärungen, Aufgaben, Übungsarbeit, Glossar und Lösungen.",
+  "a4": "In A4 öffnen",
+  "a3": "Als Heft drucken (A3)",
+  "a3_p": "Drucke beidseitig auf A3 und wende über die kurze Kante. Falte die Blätter in der Mitte und hefte sie.",
+  "extra_p": "Aufgaben wie in der Klassenarbeit, Schritt für Schritt gelöst.",
+  "note": "Die Bilder sind mit KI erstellt, die Stimme ist synthetisch. Schaubilder und Figuren sind exakt gezeichnet.",
+  "source": "Inhaltlich orientiert an:",
+  "langs": "Sprache",
+  "skip": "Zum Inhalt",
+  "notfound": "Diese Seite gibt es nicht.",
+  "gohome": "Alle Hefte ansehen",
+  "lic": [
+   "Arbeitsblätter, Hefte, Texte und Bilder dieser Website stehen unter der Lizenz",
+   "Du darfst sie nicht kommerziell drucken, teilen und bearbeiten, wenn du „Material escolar, hneyra.github.io/material-escolar“ nennst und dieselbe Lizenz verwendest. Die YouTube-Videos gehören nicht dazu."
+  ]
+ },
+ "en": {
+  "name": "English",
+  "site": "Year 6 materials",
+  "h1": "Watch the video, study the booklet and practise with the worksheets.",
+  "lead": "Free Science and Maths materials for Year 6. Pick a book.",
+  "home_desc": "Learning videos, study booklets and worksheets with answers for Year 6: the skeleton, fractions, coordinates, breathing and circulation.",
+  "grade": "Year 6",
+  "how": "How to study a topic",
+  "steps": [
+   [
+    "Watch the video",
+    "It lasts about 15 minutes and asks you questions. Pause and answer before you see the solution."
+   ],
+   [
+    "Study the booklet",
+    "Go over each chapter with explanations, exercises and a practice test."
+   ],
+   [
+    "Practise with the worksheets",
+    "They have theory, worked examples and exercises at three levels. The answers are at the end."
+   ]
+  ],
+  "back": "All books",
+  "play": "Watch the video",
+  "yt": "The video only loads from YouTube when you press it.",
+  "open_yt": "Open on YouTube",
+  "chapters": "Chapters",
+  "soon": "This video is coming soon. You can already use the worksheets.",
+  "sheet": "Worksheets",
+  "sheet_p": "Theory, worked examples, exercises and answers.",
+  "download": "Open PDF",
+  "pages": "pages",
+  "book": "Study booklet",
+  "book_p": "The whole topic in one booklet: explanations, exercises, practice test, glossary and answers.",
+  "a4": "Open in A4",
+  "a3": "Print as a booklet (A3)",
+  "a3_p": "Print double-sided on A3, flipping on the short edge. Fold the sheets in half and staple them.",
+  "extra_p": "Exercises like the ones in the test, solved step by step.",
+  "note": "The pictures are made with AI and the voice is synthetic. Diagrams and figures are drawn exactly.",
+  "source": "Content informed by:",
+  "langs": "Language",
+  "skip": "Skip to content",
+  "notfound": "This page does not exist.",
+  "gohome": "See all books",
+  "lic": [
+   "The worksheets, booklets, texts and pictures on this website are licensed under",
+   "You may print, share and adapt them for non-commercial use if you credit “Material escolar, hneyra.github.io/material-escolar” and use the same licence. The YouTube videos are not included."
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+---
+layout: default
+---
+{%- assign lang = page.lang -%}{%- assign ui = site.data.ui[lang] -%}
+{%- assign t = site.data.topics | where: "id", page.topic | first -%}{%- assign d = t.l[lang] -%}
+<section class="cover">
+  <div class="wrap">
+    {% include label.html t=t lang=lang tag="h1" %}
+    <img src="{{ '/assets/img/' | append: t.id | append: '-cover.jpg' | relative_url }}" alt="" width="640" height="640">
+  </div>
+</section>
+{%- for p in d.parts %}
+<section class="part{% if p.sheet_only %} only{% endif %}">
+  <h2><span>{{ p.label }}</span> {{ p.title }}</h2>
+  {%- unless p.sheet_only %}
+  <p class="blurb">{{ p.blurb }}</p>
+  <div class="watch">
+    {%- if p.video %}
+    <div class="player" data-id="{{ p.video }}" data-title="{{ p.title | escape }}">
+      <a class="poster" href="https://youtu.be/{{ p.video }}" target="_blank" rel="noopener">
+        <img src="{{ '/assets/img/' | append: p.img | relative_url }}" alt="" width="960" height="540">
+        <span class="play">{{ ui.play }}</span>
+      </a>
+      <p class="yt">{{ ui.yt }} <a href="https://youtu.be/{{ p.video }}" target="_blank" rel="noopener">{{ ui.open_yt }}</a></p>
+    </div>
+    <div class="chapters">
+      <h3>{{ ui.chapters }}</h3>
+      <ol>
+      {%- for c in p.chapters %}
+        <li><a href="https://youtu.be/{{ p.video }}?t={{ c.t }}" data-t="{{ c.t }}" target="_blank" rel="noopener"><time>{{ c.at }}</time> {{ c.name }}</a></li>
+      {%- endfor %}
+      </ol>
+    </div>
+    {%- else %}
+    <div class="player soon">
+      <div class="poster"><img src="{{ '/assets/img/' | append: p.img | relative_url }}" alt="" width="960" height="540"></div>
+      <p class="yt">{{ ui.soon }}</p>
+    </div>
+    {%- endif %}
+  </div>
+  {%- endunless %}
+  {%- capture sp %}{% if p.sheet_only %}{{ ui.extra_p }}{% else %}{{ ui.sheet_p }}{% endif %}{% endcapture %}
+  <div class="doc">
+    <a href="{{ '/pdf/' | append: p.sheet.file | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/img/pdf/' | append: p.sheet.img | relative_url }}" alt="" width="438" height="620"></a>
+    <div>
+      <h3>{{ ui.sheet }}</h3>
+      <p>{{ sp }} {{ p.sheet.pages }} {{ ui.pages }}.</p>
+      <a class="btn" href="{{ '/pdf/' | append: p.sheet.file | relative_url }}">{{ ui.download }} <small>{% if lang == 'en' %}{{ p.sheet.mb }}{% else %}{{ p.sheet.mb | replace: '.', ',' }}{% endif %} MB</small></a>
+    </div>
+  </div>
+</section>
+{%- endfor %}
+{%- if d.book %}
+<section class="part study">
+  <div class="doc big">
+    <a href="{{ '/pdf/' | append: d.book.file | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/img/pdf/' | append: d.book.img | relative_url }}" alt="" width="438" height="620"></a>
+    <div>
+      <h2>{{ ui.book }}</h2>
+      <p>{{ ui.book_p }} {{ d.book.pages }} {{ ui.pages }}.</p>
+      <p class="btns"><a class="btn" href="{{ '/pdf/' | append: d.book.file | relative_url }}">{{ ui.a4 }} <small>{% if lang == 'en' %}{{ d.book.mb }}{% else %}{{ d.book.mb | replace: '.', ',' }}{% endif %} MB</small></a>
+      <a class="btn alt" href="{{ '/pdf/' | append: d.book_a3.file | relative_url }}">{{ ui.a3 }} <small>{% if lang == 'en' %}{{ d.book_a3.mb }}{% else %}{{ d.book_a3.mb | replace: '.', ',' }}{% endif %} MB</small></a></p>
+      <p class="tip">{{ ui.a3_p }}</p>
+    </div>
+  </div>
+</section>
+{%- endif %}

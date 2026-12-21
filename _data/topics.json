@@ -1,0 +1,1461 @@
+[
+ {
+  "id": "skelett",
+  "color": "#0f7d72",
+  "dark": "#0a5f57",
+  "slug": {
+   "de": "skelett",
+   "es": "esqueleto",
+   "en": "skeleton"
+  },
+  "name": {
+   "de": "Das Skelett",
+   "es": "El esqueleto",
+   "en": "The skeleton"
+  },
+  "subject": {
+   "de": "NaWi",
+   "es": "Ciencias",
+   "en": "Science"
+  },
+  "source": "",
+  "l": {
+   "es": {
+    "parts": [
+     {
+      "label": "Parte 1",
+      "title": "Huesos y bóveda del pie",
+      "blurb": "¿Por qué el centro de tu huella mojada queda seco? Huesitos te explica paso a paso todo lo que necesitas saber sobre el esqueleto, los huesos y la bóveda del pie para tu prueba. Con mini-quiz después de cada capítulo y un quiz final.",
+      "video": "0wLB3N2H34c",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "El misterio de la huella"
+       },
+       {
+        "t": 34,
+        "at": "0:34",
+        "name": "¿Qué hace nuestro esqueleto? (sostener, proteger, mover; sus tres partes)"
+       },
+       {
+        "t": 174,
+        "at": "2:54",
+        "name": "Nombres de los huesos, de la A a la H"
+       },
+       {
+        "t": 275,
+        "at": "4:35",
+        "name": "¿Cómo está formado un hueso? (periostio, hueso compacto, cavidad medular, médula ósea)"
+       },
+       {
+        "t": 434,
+        "at": "7:14",
+        "name": "¿Por qué el pie tiene una bóveda? (tarso, metatarso, dedos, arcos, pie plano)"
+       },
+       {
+        "t": 579,
+        "at": "9:39",
+        "name": "Quiz final"
+       },
+       {
+        "t": 668,
+        "at": "11:08",
+        "name": "Tu misión"
+       }
+      ],
+      "img": "skelett-s1.jpg",
+      "sheet": {
+       "file": "Esqueleto-Parte1-Fichas-ES.pdf",
+       "img": "Esqueleto-Parte1-Fichas-ES.jpg",
+       "pages": 15,
+       "mb": "0.7"
+      }
+     },
+     {
+      "label": "Parte 2",
+      "title": "Columna, discos y espalda sana",
+      "blurb": "¿Por qué por la noche mides un poquito menos que por la mañana? Huesitos te explica la columna vertebral, las vértebras y los discos, y cómo sentarte, agacharte y levantar peso sin dañar tu espalda. Con mini-quiz después de cada capítulo y un quiz final.",
+      "video": "1v028u-qM-Y",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "El misterio de la estatura"
+       },
+       {
+        "t": 42,
+        "at": "0:42",
+        "name": "La columna vertebral como sostén (forma de doble S, cinco partes)"
+       },
+       {
+        "t": 179,
+        "at": "2:59",
+        "name": "Vértebras y discos (cuerpo vertebral, arco, agujero, médula espinal)"
+       },
+       {
+        "t": 322,
+        "at": "5:22",
+        "name": "Sentarse, agacharse, levantar"
+       },
+       {
+        "t": 462,
+        "at": "7:42",
+        "name": "Consejos para la escuela (caja de bebidas, mochila, clase de lectura)"
+       },
+       {
+        "t": 562,
+        "at": "9:22",
+        "name": "Quiz final"
+       },
+       {
+        "t": 655,
+        "at": "10:55",
+        "name": "¡Ya sabes cuidar tu espalda!"
+       }
+      ],
+      "img": "skelett-s2.jpg",
+      "sheet": {
+       "file": "Esqueleto-Parte2-Fichas-ES.pdf",
+       "img": "Esqueleto-Parte2-Fichas-ES.jpg",
+       "pages": 15,
+       "mb": "0.7"
+      }
+     }
+    ]
+   },
+   "de": {
+    "parts": [
+     {
+      "label": "Teil 1",
+      "title": "Knochen, Knochenaufbau & Fußgewölbe",
+      "blurb": "Warum bleibt die Mitte deines nassen Fußabdrucks trocken? Knochi erklärt dir Schritt für Schritt alles, was du für den Fragenkatalog „Das menschliche Skelett“ (Stunde 1, Aufgaben 1–20) wissen musst – mit Mini-Quiz nach jedem Kapitel und Abschlussquiz.",
+      "video": "2PM5b45ElyY",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "Das Fußabdruck-Rätsel"
+       },
+       {
+        "t": 27,
+        "at": "0:27",
+        "name": "Was leistet unser Skelett? (Stützen, Schützen, Bewegen; Kopf-, Rumpf-, Gliedmaßenskelett)"
+       },
+       {
+        "t": 147,
+        "at": "2:27",
+        "name": "Knochennamen von A bis H"
+       },
+       {
+        "t": 238,
+        "at": "3:58",
+        "name": "Wie ist ein Knochen aufgebaut? (Knochenhaut, Knochenrinde, Markhöhle, Knochenmark)"
+       },
+       {
+        "t": 391,
+        "at": "6:31",
+        "name": "Warum hat der Fuß ein Gewölbe? (Fußwurzel, Mittelfuß, Zehen, Längs- und Quergewölbe, Plattfuß)"
+       },
+       {
+        "t": 536,
+        "at": "8:56",
+        "name": "Abschlussquiz"
+       },
+       {
+        "t": 624,
+        "at": "10:24",
+        "name": "Deine Mission"
+       }
+      ],
+      "img": "skelett-s1.jpg",
+      "sheet": {
+       "file": "Skelett-Teil1-Arbeitsblaetter-DE.pdf",
+       "img": "Skelett-Teil1-Arbeitsblaetter-DE.jpg",
+       "pages": 15,
+       "mb": "0.7"
+      }
+     },
+     {
+      "label": "Teil 2",
+      "title": "Wirbelsäule, Bandscheiben & gesunder Rücken",
+      "blurb": "Warum bist du abends ein kleines bisschen kleiner als morgens? Knochi erklärt dir die Wirbelsäule, Wirbel und Bandscheiben – und wie du richtig sitzt, dich bückst und hebst. Alles für den Fragenkatalog „Das menschliche Skelett“ (Stunde 2, Aufgaben 21–40), mit Mini-Quiz nach jedem Kapitel und Abschlussquiz.",
+      "video": "nxVmK8ZCyE0",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "Das Mess-Rätsel"
+       },
+       {
+        "t": 32,
+        "at": "0:32",
+        "name": "Die Wirbelsäule als Stütze (Doppel-S-Form, fünf Abschnitte)"
+       },
+       {
+        "t": 160,
+        "at": "2:40",
+        "name": "Wirbel und Bandscheiben (Wirbelkörper, Wirbelbogen, Wirbelloch, Rückenmark)"
+       },
+       {
+        "t": 294,
+        "at": "4:54",
+        "name": "Sitzen, bücken, heben"
+       },
+       {
+        "t": 421,
+        "at": "7:01",
+        "name": "Tipps für den Schulalltag (Getränkekiste, Schulranzen, lange Lesestunde)"
+       },
+       {
+        "t": 509,
+        "at": "8:29",
+        "name": "Abschlussquiz"
+       },
+       {
+        "t": 599,
+        "at": "9:59",
+        "name": "Du bist jetzt Rücken-Profi!"
+       }
+      ],
+      "img": "skelett-s2.jpg",
+      "sheet": {
+       "file": "Skelett-Teil2-Arbeitsblaetter-DE.pdf",
+       "img": "Skelett-Teil2-Arbeitsblaetter-DE.jpg",
+       "pages": 15,
+       "mb": "0.7"
+      }
+     }
+    ]
+   },
+   "en": {
+    "parts": [
+     {
+      "label": "Part 1",
+      "title": "Bones & Foot Arches",
+      "blurb": "Why does the middle of your wet footprint stay dry? Bony walks you step by step through everything you need to know about the skeleton, bones and foot arches for your test. With a mini-quiz after every chapter and a final quiz.",
+      "video": "YqEOxu0y7ls",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "The footprint mystery"
+       },
+       {
+        "t": 33,
+        "at": "0:33",
+        "name": "What does our skeleton do? (support, protect, move; its three parts)"
+       },
+       {
+        "t": 158,
+        "at": "2:38",
+        "name": "Bone names from A to H"
+       },
+       {
+        "t": 256,
+        "at": "4:16",
+        "name": "How is a bone built? (periosteum, compact bone, marrow cavity, bone marrow)"
+       },
+       {
+        "t": 415,
+        "at": "6:55",
+        "name": "Why does the foot have arches? (tarsals, metatarsals, toes, arches, flat foot)"
+       },
+       {
+        "t": 559,
+        "at": "9:19",
+        "name": "Final quiz"
+       },
+       {
+        "t": 652,
+        "at": "10:52",
+        "name": "Your mission"
+       }
+      ],
+      "img": "skelett-s1.jpg",
+      "sheet": {
+       "file": "Skeleton-Part1-Worksheets-EN.pdf",
+       "img": "Skeleton-Part1-Worksheets-EN.jpg",
+       "pages": 15,
+       "mb": "0.7"
+      }
+     },
+     {
+      "label": "Part 2",
+      "title": "Spine, Discs & a Healthy Back",
+      "blurb": "Why are you a tiny bit shorter in the evening than in the morning? Bony explains the spine, vertebrae and discs, and how to sit, bend and lift without hurting your back. With a mini-quiz after every chapter and a final quiz.",
+      "video": "KLDaJUXACXQ",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "The height mystery"
+       },
+       {
+        "t": 40,
+        "at": "0:40",
+        "name": "The spine as a support (double-S shape, five sections)"
+       },
+       {
+        "t": 168,
+        "at": "2:48",
+        "name": "Vertebrae and discs (vertebral body, arch, foramen, spinal cord)"
+       },
+       {
+        "t": 308,
+        "at": "5:08",
+        "name": "Sitting, bending, lifting"
+       },
+       {
+        "t": 439,
+        "at": "7:19",
+        "name": "Tips for school life (drinks crate, school bag, long reading lesson)"
+       },
+       {
+        "t": 537,
+        "at": "8:57",
+        "name": "Final quiz"
+       },
+       {
+        "t": 630,
+        "at": "10:30",
+        "name": "You're a back pro now!"
+       }
+      ],
+      "img": "skelett-s2.jpg",
+      "sheet": {
+       "file": "Skeleton-Part2-Worksheets-EN.pdf",
+       "img": "Skeleton-Part2-Worksheets-EN.jpg",
+       "pages": 15,
+       "mb": "0.7"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "brueche",
+  "color": "#c2570a",
+  "dark": "#964207",
+  "slug": {
+   "de": "brueche",
+   "es": "fracciones",
+   "en": "fractions"
+  },
+  "name": {
+   "de": "Brüche",
+   "es": "Fracciones",
+   "en": "Fractions"
+  },
+  "subject": {
+   "de": "Mathe",
+   "es": "Matemáticas",
+   "en": "Maths"
+  },
+  "source": "Hoch, S., Reinhold, F., Werner, B., Reiss, K. & Richter-Gebert, J. (2018). Bruchrechnen. Bruchzahlen & Bruchteile greifen & begreifen. TU München. doi:10.14459/2018md1436808 (CC BY-NC-ND 4.0)",
+  "l": {
+   "es": {
+    "parts": [
+     {
+      "label": "Parte 1",
+      "title": "¿Qué es una fracción?",
+      "blurb": "¿Un cuarto siempre es lo mismo? Teilo, la nutria cocinera, te muestra con pizza, chocolate y tiras qué es una fracción, qué dicen el numerador y el denominador y cómo calcular la fracción de una cantidad. Con mini-quiz después de cada capítulo y un quiz final.",
+      "video": "3BQahXtFrx0",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "El acertijo de la pizza"
+       },
+       {
+        "t": 37,
+        "at": "0:37",
+        "name": "¿Qué es una fracción? (numerador, denominador)"
+       },
+       {
+        "t": 242,
+        "at": "4:02",
+        "name": "Fracciones unitarias"
+       },
+       {
+        "t": 393,
+        "at": "6:33",
+        "name": "Fracción de una cantidad (dinero, tiempo, longitudes)"
+       },
+       {
+        "t": 610,
+        "at": "10:10",
+        "name": "Dividir da fracciones"
+       },
+       {
+        "t": 752,
+        "at": "12:32",
+        "name": "Quiz final"
+       },
+       {
+        "t": 858,
+        "at": "14:18",
+        "name": "Resumen"
+       }
+      ],
+      "img": "brueche-t1.jpg",
+      "sheet": {
+       "file": "Fracciones-Parte1-Fichas-ES.pdf",
+       "img": "Fracciones-Parte1-Fichas-ES.jpg",
+       "pages": 15,
+       "mb": "0.6"
+      }
+     },
+     {
+      "label": "Parte 2",
+      "title": "Amplificar, simplificar y comparar",
+      "blurb": "¿A quién le queda más chocolate: cuatro octavos o un medio? Teilo te muestra cómo amplificar, simplificar, ubicar y comparar fracciones. Con mini-quiz después de cada capítulo y un quiz final.",
+      "video": "j5f6u3LO0Q0",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "El acertijo del chocolate"
+       },
+       {
+        "t": 35,
+        "at": "0:35",
+        "name": "Repaso"
+       },
+       {
+        "t": 54,
+        "at": "0:54",
+        "name": "Amplificar y simplificar"
+       },
+       {
+        "t": 252,
+        "at": "4:12",
+        "name": "La recta numérica (fracciones propias, impropias y aparentes)"
+       },
+       {
+        "t": 397,
+        "at": "6:37",
+        "name": "Números mixtos"
+       },
+       {
+        "t": 561,
+        "at": "9:21",
+        "name": "Comparar fracciones (denominador común)"
+       },
+       {
+        "t": 774,
+        "at": "12:54",
+        "name": "Quiz final"
+       },
+       {
+        "t": 897,
+        "at": "14:57",
+        "name": "Resumen"
+       }
+      ],
+      "img": "brueche-t2.jpg",
+      "sheet": {
+       "file": "Fracciones-Parte2-Fichas-ES.pdf",
+       "img": "Fracciones-Parte2-Fichas-ES.jpg",
+       "pages": 15,
+       "mb": "0.6"
+      }
+     },
+     {
+      "label": "Parte 3",
+      "title": "Práctica para el examen",
+      "sheet_only": true,
+      "sheet": {
+       "file": "Fracciones-Parte3-Fichas-ES.pdf",
+       "img": "Fracciones-Parte3-Fichas-ES.jpg",
+       "pages": 25,
+       "mb": "0.6"
+      }
+     }
+    ],
+    "book": {
+     "file": "Fracciones-Cuaderno-ES.pdf",
+     "img": "Fracciones-Cuaderno-ES.jpg",
+     "pages": 34,
+     "mb": "2.3"
+    },
+    "book_a3": {
+     "file": "Fracciones-Cuaderno-ES_Imprimir-A3.pdf",
+     "img": "Fracciones-Cuaderno-ES_Imprimir-A3.jpg",
+     "pages": 18,
+     "mb": "2.3"
+    }
+   },
+   "de": {
+    "parts": [
+     {
+      "label": "Teil 1",
+      "title": "Was ist ein Bruch?",
+      "blurb": "Ist ein Viertel immer gleich viel? Teilo, der Otter-Koch, zeigt dir an Pizza, Schokolade und Streifen, was ein Bruch ist – mit Mini-Quiz nach jedem Kapitel und Abschlussquiz.",
+      "video": "WCSQ2MSP0W0",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "Das Pizza-Rätsel"
+       },
+       {
+        "t": 34,
+        "at": "0:34",
+        "name": "Was ist ein Bruch? (Zähler, Nenner, Bruchstrich)"
+       },
+       {
+        "t": 223,
+        "at": "3:43",
+        "name": "Stammbrüche"
+       },
+       {
+        "t": 369,
+        "at": "6:09",
+        "name": "Bruchteile von Größen (Geld, Zeit, Längen)"
+       },
+       {
+        "t": 589,
+        "at": "9:49",
+        "name": "Teilen ergibt Brüche"
+       },
+       {
+        "t": 723,
+        "at": "12:03",
+        "name": "Abschlussquiz"
+       },
+       {
+        "t": 828,
+        "at": "13:48",
+        "name": "Zusammenfassung"
+       }
+      ],
+      "img": "brueche-t1.jpg",
+      "sheet": {
+       "file": "Brueche-Teil1-Arbeitsblaetter-DE.pdf",
+       "img": "Brueche-Teil1-Arbeitsblaetter-DE.jpg",
+       "pages": 15,
+       "mb": "0.6"
+      }
+     },
+     {
+      "label": "Teil 2",
+      "title": "Erweitern, Kürzen & Vergleichen",
+      "blurb": "Wer hat mehr Schokolade übrig: zwei Drittel oder drei Viertel? Teilo zeigt dir, wie du Brüche erweiterst, kürzt, am Zahlenstrahl findest und vergleichst – mit Mini-Quiz nach jedem Kapitel und Abschlussquiz.",
+      "video": "B4QXqiWtlNQ",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "Das Schokoladen-Rätsel"
+       },
+       {
+        "t": 42,
+        "at": "0:42",
+        "name": "Wiederholung"
+       },
+       {
+        "t": 68,
+        "at": "1:08",
+        "name": "Erweitern und Kürzen"
+       },
+       {
+        "t": 259,
+        "at": "4:19",
+        "name": "Der Zahlenstrahl (echte und unechte Brüche, Scheinbrüche)"
+       },
+       {
+        "t": 394,
+        "at": "6:34",
+        "name": "Gemischte Zahlen"
+       },
+       {
+        "t": 561,
+        "at": "9:21",
+        "name": "Brüche vergleichen (Hauptnenner)"
+       },
+       {
+        "t": 770,
+        "at": "12:50",
+        "name": "Abschlussquiz"
+       },
+       {
+        "t": 894,
+        "at": "14:54",
+        "name": "Zusammenfassung"
+       }
+      ],
+      "img": "brueche-t2.jpg",
+      "sheet": {
+       "file": "Brueche-Teil2-Arbeitsblaetter-DE.pdf",
+       "img": "Brueche-Teil2-Arbeitsblaetter-DE.jpg",
+       "pages": 15,
+       "mb": "0.6"
+      }
+     },
+     {
+      "label": "Teil 3",
+      "title": "Üben für die Klassenarbeit",
+      "sheet_only": true,
+      "sheet": {
+       "file": "Brueche-Teil3-Arbeitsblaetter-DE.pdf",
+       "img": "Brueche-Teil3-Arbeitsblaetter-DE.jpg",
+       "pages": 25,
+       "mb": "0.6"
+      }
+     }
+    ],
+    "book": {
+     "file": "Brueche-Lernheft-DE.pdf",
+     "img": "Brueche-Lernheft-DE.jpg",
+     "pages": 34,
+     "mb": "2.3"
+    },
+    "book_a3": {
+     "file": "Brueche-Lernheft-DE_Druck-A3.pdf",
+     "img": "Brueche-Lernheft-DE_Druck-A3.jpg",
+     "pages": 18,
+     "mb": "2.3"
+    }
+   },
+   "en": {
+    "parts": [
+     {
+      "label": "Part 1",
+      "title": "What Is a Fraction?",
+      "blurb": "Is a quarter always the same amount? Teilo the otter chef uses pizza, chocolate and strips to show you what a fraction is, what the numerator and the denominator tell you and how to find a fraction of an amount. With a mini-quiz after every chapter and a final quiz.",
+      "video": "DTvF-d5m9ts",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "The pizza riddle"
+       },
+       {
+        "t": 32,
+        "at": "0:32",
+        "name": "What is a fraction? (numerator, denominator)"
+       },
+       {
+        "t": 225,
+        "at": "3:45",
+        "name": "Unit fractions"
+       },
+       {
+        "t": 366,
+        "at": "6:06",
+        "name": "Fractions of amounts (money, time, lengths)"
+       },
+       {
+        "t": 590,
+        "at": "9:50",
+        "name": "Dividing makes fractions"
+       },
+       {
+        "t": 723,
+        "at": "12:03",
+        "name": "Final quiz"
+       },
+       {
+        "t": 828,
+        "at": "13:48",
+        "name": "Summary"
+       }
+      ],
+      "img": "brueche-t1.jpg",
+      "sheet": {
+       "file": "Fractions-Part1-Worksheets-EN.pdf",
+       "img": "Fractions-Part1-Worksheets-EN.jpg",
+       "pages": 15,
+       "mb": "0.6"
+      }
+     },
+     {
+      "label": "Part 2",
+      "title": "Equivalent Fractions & Comparing",
+      "blurb": "Who has more chocolate left: four eighths or one half? Teilo shows you how to expand, simplify, place and compare fractions. With a mini-quiz after every chapter and a final quiz.",
+      "video": "I_GGdC0khUM",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "The chocolate riddle"
+       },
+       {
+        "t": 37,
+        "at": "0:37",
+        "name": "Recap"
+       },
+       {
+        "t": 61,
+        "at": "1:01",
+        "name": "Expanding and simplifying"
+       },
+       {
+        "t": 239,
+        "at": "3:59",
+        "name": "The number line (proper, improper and apparent fractions)"
+       },
+       {
+        "t": 380,
+        "at": "6:20",
+        "name": "Mixed numbers"
+       },
+       {
+        "t": 544,
+        "at": "9:04",
+        "name": "Comparing fractions (common denominator)"
+       },
+       {
+        "t": 748,
+        "at": "12:28",
+        "name": "Final quiz"
+       },
+       {
+        "t": 868,
+        "at": "14:28",
+        "name": "Summary"
+       }
+      ],
+      "img": "brueche-t2.jpg",
+      "sheet": {
+       "file": "Fractions-Part2-Worksheets-EN.pdf",
+       "img": "Fractions-Part2-Worksheets-EN.jpg",
+       "pages": 15,
+       "mb": "0.6"
+      }
+     },
+     {
+      "label": "Part 3",
+      "title": "Practice for the test",
+      "sheet_only": true,
+      "sheet": {
+       "file": "Fractions-Part3-Worksheets-EN.pdf",
+       "img": "Fractions-Part3-Worksheets-EN.jpg",
+       "pages": 25,
+       "mb": "0.6"
+      }
+     }
+    ],
+    "book": {
+     "file": "Fractions-Booklet-EN.pdf",
+     "img": "Fractions-Booklet-EN.jpg",
+     "pages": 32,
+     "mb": "2.3"
+    },
+    "book_a3": {
+     "file": "Fractions-Booklet-EN_Print-A3.pdf",
+     "img": "Fractions-Booklet-EN_Print-A3.jpg",
+     "pages": 16,
+     "mb": "2.3"
+    }
+   }
+  }
+ },
+ {
+  "id": "koordinaten",
+  "color": "#2f6fbf",
+  "dark": "#22558f",
+  "slug": {
+   "de": "koordinaten",
+   "es": "coordenadas",
+   "en": "coordinates"
+  },
+  "name": {
+   "de": "Koordinaten",
+   "es": "Coordenadas",
+   "en": "Coordinates"
+  },
+  "subject": {
+   "de": "Mathe",
+   "es": "Matemáticas",
+   "en": "Maths"
+  },
+  "source": "",
+  "l": {
+   "es": {
+    "parts": [
+     {
+      "label": "Parte 1",
+      "title": "El sistema de coordenadas",
+      "blurb": "¿La palmera o el pantano de cocodrilos? Kiko, el geco explorador, te muestra cómo encontrar cualquier punto con dos números: ¡primero caminar, luego trepar! Con mini-quiz después de cada capítulo y un quiz final.",
+      "video": "P4XK_1xEois",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "El mapa del tesoro"
+       },
+       {
+        "t": 34,
+        "at": "0:34",
+        "name": "El sistema de coordenadas (ejes y origen)"
+       },
+       {
+        "t": 151,
+        "at": "2:31",
+        "name": "Ubicar y leer puntos"
+       },
+       {
+        "t": 415,
+        "at": "6:55",
+        "name": "Figuras y líneas"
+       },
+       {
+        "t": 618,
+        "at": "10:18",
+        "name": "Los cuatro cuadrantes (coordenadas negativas)"
+       },
+       {
+        "t": 790,
+        "at": "13:10",
+        "name": "Quiz final"
+       },
+       {
+        "t": 902,
+        "at": "15:02",
+        "name": "Resumen"
+       }
+      ],
+      "img": "koordinaten-t1.jpg",
+      "sheet": {
+       "file": "Coordenadas-Parte1-Fichas-ES.pdf",
+       "img": "Coordenadas-Parte1-Fichas-ES.jpg",
+       "pages": 12,
+       "mb": "0.6"
+      }
+     },
+     {
+      "label": "Parte 2",
+      "title": "Reflejar, trasladar, girar",
+      "blurb": "¿Se puede convertir la pieza S en una Z solo deslizándola y girándola? Kiko te muestra la simetría axial, la reflexión, la traslación, el giro y la congruencia. Con mini-quiz después de cada capítulo y un quiz final.",
+      "video": "NqlVx_8YDsk",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "El acertijo de las piezas"
+       },
+       {
+        "t": 23,
+        "at": "0:23",
+        "name": "Simetría axial"
+       },
+       {
+        "t": 140,
+        "at": "2:20",
+        "name": "Reflejar (punto imagen, sentido de recorrido)"
+       },
+       {
+        "t": 330,
+        "at": "5:30",
+        "name": "Trasladar (flecha de traslación)"
+       },
+       {
+        "t": 451,
+        "at": "7:31",
+        "name": "Girar (centro y ángulo de giro)"
+       },
+       {
+        "t": 651,
+        "at": "10:51",
+        "name": "Congruencia"
+       },
+       {
+        "t": 787,
+        "at": "13:07",
+        "name": "Quiz final"
+       },
+       {
+        "t": 899,
+        "at": "14:59",
+        "name": "Resumen"
+       }
+      ],
+      "img": "koordinaten-t2.jpg",
+      "sheet": {
+       "file": "Coordenadas-Parte2-Fichas-ES.pdf",
+       "img": "Coordenadas-Parte2-Fichas-ES.jpg",
+       "pages": 15,
+       "mb": "0.7"
+      }
+     }
+    ],
+    "book": {
+     "file": "Coordenadas-Cuaderno-ES.pdf",
+     "img": "Coordenadas-Cuaderno-ES.jpg",
+     "pages": 48,
+     "mb": "3.5"
+    },
+    "book_a3": {
+     "file": "Coordenadas-Cuaderno-ES_Imprimir-A3.pdf",
+     "img": "Coordenadas-Cuaderno-ES_Imprimir-A3.jpg",
+     "pages": 24,
+     "mb": "3.5"
+    }
+   },
+   "de": {
+    "parts": [
+     {
+      "label": "Teil 1",
+      "title": "Das Koordinatensystem",
+      "blurb": "Palme oder Krokodilsumpf? Kiko, der Gecko-Entdecker, zeigt dir, wie du mit zwei Zahlen jeden Punkt findest – erst laufen, dann klettern! Mit Mini-Quiz nach jedem Kapitel und Abschlussquiz.",
+      "video": "n-c1gNxAcfc",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "Die Schatzkarte"
+       },
+       {
+        "t": 28,
+        "at": "0:28",
+        "name": "Das Koordinatensystem (x-Achse, y-Achse, Ursprung)"
+       },
+       {
+        "t": 129,
+        "at": "2:09",
+        "name": "Punkte eintragen und ablesen"
+       },
+       {
+        "t": 363,
+        "at": "6:03",
+        "name": "Figuren und Linien"
+       },
+       {
+        "t": 531,
+        "at": "8:51",
+        "name": "Alle vier Quadranten (negative Koordinaten)"
+       },
+       {
+        "t": 709,
+        "at": "11:49",
+        "name": "Abschlussquiz"
+       },
+       {
+        "t": 819,
+        "at": "13:39",
+        "name": "Zusammenfassung"
+       }
+      ],
+      "img": "koordinaten-t1.jpg",
+      "sheet": {
+       "file": "Koordinaten-Teil1-Arbeitsblaetter-DE.pdf",
+       "img": "Koordinaten-Teil1-Arbeitsblaetter-DE.jpg",
+       "pages": 12,
+       "mb": "0.6"
+      }
+     },
+     {
+      "label": "Teil 2",
+      "title": "Spiegeln, Verschieben, Drehen",
+      "blurb": "Wird aus dem S-Klötzchen ein Z, nur durch Schieben und Drehen? Kiko zeigt dir Achsensymmetrie, Spiegeln, Verschieben, Drehen und Kongruenz – mit Mini-Quiz nach jedem Kapitel und Abschlussquiz.",
+      "video": "3E1FD2iYdCM",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "Das Klötzchen-Rätsel"
+       },
+       {
+        "t": 22,
+        "at": "0:22",
+        "name": "Achsensymmetrie"
+       },
+       {
+        "t": 141,
+        "at": "2:21",
+        "name": "Spiegeln (Bildpunkt, Umlaufsinn)"
+       },
+       {
+        "t": 319,
+        "at": "5:19",
+        "name": "Verschieben (Verschiebungspfeil)"
+       },
+       {
+        "t": 444,
+        "at": "7:24",
+        "name": "Drehen (Drehzentrum, Drehwinkel)"
+       },
+       {
+        "t": 629,
+        "at": "10:29",
+        "name": "Kongruenz (deckungsgleich)"
+       },
+       {
+        "t": 758,
+        "at": "12:38",
+        "name": "Abschlussquiz"
+       },
+       {
+        "t": 868,
+        "at": "14:28",
+        "name": "Zusammenfassung"
+       }
+      ],
+      "img": "koordinaten-t2.jpg",
+      "sheet": {
+       "file": "Koordinaten-Teil2-Arbeitsblaetter-DE.pdf",
+       "img": "Koordinaten-Teil2-Arbeitsblaetter-DE.jpg",
+       "pages": 15,
+       "mb": "0.7"
+      }
+     }
+    ],
+    "book": {
+     "file": "Koordinaten-Lernheft-DE.pdf",
+     "img": "Koordinaten-Lernheft-DE.jpg",
+     "pages": 48,
+     "mb": "3.5"
+    },
+    "book_a3": {
+     "file": "Koordinaten-Lernheft-DE_Druck-A3.pdf",
+     "img": "Koordinaten-Lernheft-DE_Druck-A3.jpg",
+     "pages": 24,
+     "mb": "3.5"
+    }
+   },
+   "en": {
+    "parts": [
+     {
+      "label": "Part 1",
+      "title": "The Coordinate System",
+      "blurb": "The palm tree or the crocodile swamp? Kiko the gecko explorer shows you how two numbers find any point: walk first, then climb! With a mini-quiz after every chapter and a final quiz.",
+      "video": "9tl6E14iks8",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "The treasure map"
+       },
+       {
+        "t": 32,
+        "at": "0:32",
+        "name": "The coordinate system (axes and origin)"
+       },
+       {
+        "t": 139,
+        "at": "2:19",
+        "name": "Plotting and reading points"
+       },
+       {
+        "t": 389,
+        "at": "6:29",
+        "name": "Shapes and lines"
+       },
+       {
+        "t": 567,
+        "at": "9:27",
+        "name": "All four quadrants (negative coordinates)"
+       },
+       {
+        "t": 738,
+        "at": "12:18",
+        "name": "Final quiz"
+       },
+       {
+        "t": 850,
+        "at": "14:10",
+        "name": "Summary"
+       }
+      ],
+      "img": "koordinaten-t1.jpg",
+      "sheet": {
+       "file": "Coordinates-Part1-Worksheets-EN.pdf",
+       "img": "Coordinates-Part1-Worksheets-EN.jpg",
+       "pages": 12,
+       "mb": "0.6"
+      }
+     },
+     {
+      "label": "Part 2",
+      "title": "Reflect, Translate, Rotate",
+      "blurb": "Can the S-piece become a Z just by sliding and turning? Kiko shows you line symmetry, reflection, translation, rotation and congruence. With a mini-quiz after every chapter and a final quiz.",
+      "video": "ynvl_QaL8B8",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "The block puzzle"
+       },
+       {
+        "t": 24,
+        "at": "0:24",
+        "name": "Line symmetry"
+       },
+       {
+        "t": 134,
+        "at": "2:14",
+        "name": "Reflecting (image point, orientation)"
+       },
+       {
+        "t": 315,
+        "at": "5:15",
+        "name": "Translating (translation arrow)"
+       },
+       {
+        "t": 435,
+        "at": "7:15",
+        "name": "Rotating (centre and angle)"
+       },
+       {
+        "t": 623,
+        "at": "10:23",
+        "name": "Congruence"
+       },
+       {
+        "t": 751,
+        "at": "12:31",
+        "name": "Final quiz"
+       },
+       {
+        "t": 864,
+        "at": "14:24",
+        "name": "Summary"
+       }
+      ],
+      "img": "koordinaten-t2.jpg",
+      "sheet": {
+       "file": "Coordinates-Part2-Worksheets-EN.pdf",
+       "img": "Coordinates-Part2-Worksheets-EN.jpg",
+       "pages": 15,
+       "mb": "0.7"
+      }
+     }
+    ],
+    "book": {
+     "file": "Coordinates-Booklet-EN.pdf",
+     "img": "Coordinates-Booklet-EN.jpg",
+     "pages": 48,
+     "mb": "3.5"
+    },
+    "book_a3": {
+     "file": "Coordinates-Booklet-EN_Print-A3.pdf",
+     "img": "Coordinates-Booklet-EN_Print-A3.jpg",
+     "pages": 24,
+     "mb": "3.5"
+    }
+   }
+  }
+ },
+ {
+  "id": "atmung",
+  "color": "#b92f45",
+  "dark": "#8f2032",
+  "slug": {
+   "de": "atmung",
+   "es": "respiracion",
+   "en": "breathing"
+  },
+  "name": {
+   "de": "Atmung und Blutkreislauf",
+   "es": "Respiración y circulación",
+   "en": "Breathing and circulation"
+  },
+  "subject": {
+   "de": "Biologie",
+   "es": "Ciencias",
+   "en": "Science"
+  },
+  "source": "",
+  "l": {
+   "es": {
+    "parts": [
+     {
+      "label": "Parte 1",
+      "title": "La respiración: el camino del aire",
+      "blurb": "¿Por qué tienes que respirar y por qué ayuda el boca a boca con aire exhalado? Oxi, el glóbulo rojo, te lleva por el camino del aire: aparato respiratorio, intercambio de gases, respiración torácica y abdominal, el aire que respiras y los peligros para los pulmones. Con mini quiz después de cada capítulo y un quiz final.",
+      "video": "mBgmUwbfSLE",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "El acertijo"
+       },
+       {
+        "t": 24,
+        "at": "0:24",
+        "name": "El camino del aire (aparato respiratorio, cilios)"
+       },
+       {
+        "t": 186,
+        "at": "3:06",
+        "name": "El intercambio de gases en los alvéolos"
+       },
+       {
+        "t": 294,
+        "at": "4:54",
+        "name": "Respiración torácica y abdominal"
+       },
+       {
+        "t": 464,
+        "at": "7:44",
+        "name": "¿Qué hay en el aire que respiras? (boca a boca, energía)"
+       },
+       {
+        "t": 608,
+        "at": "10:08",
+        "name": "Peligros para el aparato respiratorio"
+       },
+       {
+        "t": 732,
+        "at": "12:12",
+        "name": "Quiz final"
+       },
+       {
+        "t": 838,
+        "at": "13:58",
+        "name": "Tu misión"
+       }
+      ],
+      "img": "atmung-t1.jpg",
+      "sheet": {
+       "file": "Respiracion-Parte1-Fichas-ES.pdf",
+       "img": "Respiracion-Parte1-Fichas-ES.jpg",
+       "pages": 11,
+       "mb": "0.5"
+      }
+     },
+     {
+      "label": "Parte 2",
+      "title": "El corazón y la circulación",
+      "blurb": "¿Puede una arteria llevar sangre pobre en oxígeno? Oxi, el glóbulo rojo, viaja contigo por el corazón y los vasos sanguíneos: arterias y venas, circulación pulmonar y sistémica, el corazón por dentro, pulso y deporte. Con mini quiz después de cada capítulo y un quiz final.",
+      "video": null,
+      "chapters": [],
+      "img": "atmung-t2.jpg",
+      "sheet": {
+       "file": "Respiracion-Parte2-Fichas-ES.pdf",
+       "img": "Respiracion-Parte2-Fichas-ES.jpg",
+       "pages": 11,
+       "mb": "0.5"
+      }
+     }
+    ],
+    "book": {
+     "file": "Respiracion-Cuaderno-ES.pdf",
+     "img": "Respiracion-Cuaderno-ES.jpg",
+     "pages": 40,
+     "mb": "3.2"
+    },
+    "book_a3": {
+     "file": "Respiracion-Cuaderno-ES_Imprimir-A3.pdf",
+     "img": "Respiracion-Cuaderno-ES_Imprimir-A3.jpg",
+     "pages": 20,
+     "mb": "3.2"
+    }
+   },
+   "de": {
+    "parts": [
+     {
+      "label": "Teil 1",
+      "title": "Die Atmung: Weg der Luft und Gasaustausch",
+      "blurb": "Warum musst du atmen, und warum hilft eine Atemspende mit ausgeatmeter Luft? Oxi, das rote Blutkörperchen, nimmt dich mit auf den Weg der Luft: Atmungsorgane, Gasaustausch, Brust- und Bauchatmung, Atemluft und Gefahren für die Lunge. Mit Mini-Quiz nach jedem Kapitel und Abschlussquiz.",
+      "video": "AgIqL6hlBWI",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "Das Rätsel"
+       },
+       {
+        "t": 22,
+        "at": "0:22",
+        "name": "Der Weg der Luft (Atmungsorgane, Flimmerhärchen)"
+       },
+       {
+        "t": 181,
+        "at": "3:01",
+        "name": "Der Gasaustausch in den Lungenbläschen"
+       },
+       {
+        "t": 282,
+        "at": "4:42",
+        "name": "Brustatmung und Bauchatmung"
+       },
+       {
+        "t": 441,
+        "at": "7:21",
+        "name": "Was steckt in der Atemluft? (Atemspende, Energie)"
+       },
+       {
+        "t": 581,
+        "at": "9:41",
+        "name": "Gefahren für die Atmungsorgane"
+       },
+       {
+        "t": 697,
+        "at": "11:37",
+        "name": "Abschlussquiz"
+       },
+       {
+        "t": 795,
+        "at": "13:15",
+        "name": "Deine Mission"
+       }
+      ],
+      "img": "atmung-t1.jpg",
+      "sheet": {
+       "file": "Atmung-Teil1-Arbeitsblaetter-DE.pdf",
+       "img": "Atmung-Teil1-Arbeitsblaetter-DE.jpg",
+       "pages": 11,
+       "mb": "0.5"
+      }
+     },
+     {
+      "label": "Teil 2",
+      "title": "Herz und Blutkreislauf",
+      "blurb": "Kann in einer Arterie sauerstoffarmes Blut fließen? Oxi, das rote Blutkörperchen, reist mit dir durch Herz und Blutgefäße: Arterien und Venen, Lungen- und Körperkreislauf, das Herz im Längsschnitt, Puls und Sport. Mit Mini-Quiz nach jedem Kapitel und Abschlussquiz.",
+      "video": "KcX7QQvnzQI",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "Das Rätsel"
+       },
+       {
+        "t": 23,
+        "at": "0:23",
+        "name": "Ein geschlossenes Netz (Arterien, Venen, Kapillaren)"
+       },
+       {
+        "t": 170,
+        "at": "2:50",
+        "name": "Lungenkreislauf und Körperkreislauf"
+       },
+       {
+        "t": 285,
+        "at": "4:45",
+        "name": "Das Herz als Pumpe (Scheidewand, Vorhöfe, Kammern, Klappen)"
+       },
+       {
+        "t": 402,
+        "at": "6:42",
+        "name": "Das Herz im Längsschnitt"
+       },
+       {
+        "t": 554,
+        "at": "9:14",
+        "name": "Puls und Sport"
+       },
+       {
+        "t": 692,
+        "at": "11:32",
+        "name": "Abschlussquiz"
+       },
+       {
+        "t": 784,
+        "at": "13:04",
+        "name": "Deine Mission"
+       }
+      ],
+      "img": "atmung-t2.jpg",
+      "sheet": {
+       "file": "Atmung-Teil2-Arbeitsblaetter-DE.pdf",
+       "img": "Atmung-Teil2-Arbeitsblaetter-DE.jpg",
+       "pages": 11,
+       "mb": "0.6"
+      }
+     }
+    ],
+    "book": {
+     "file": "Atmung-Lernheft-DE.pdf",
+     "img": "Atmung-Lernheft-DE.jpg",
+     "pages": 40,
+     "mb": "3.2"
+    },
+    "book_a3": {
+     "file": "Atmung-Lernheft-DE_Druck-A3.pdf",
+     "img": "Atmung-Lernheft-DE_Druck-A3.jpg",
+     "pages": 20,
+     "mb": "3.2"
+    }
+   },
+   "en": {
+    "parts": [
+     {
+      "label": "Part 1",
+      "title": "Breathing: The Path of the Air",
+      "blurb": "Why do you have to breathe, and how can rescue breathing with breathed-out air help? Oxi the red blood cell takes you along the path of the air: the respiratory system, gas exchange, chest and belly breathing, what is in the air we breathe and dangers to the lungs. With a mini-quiz after every chapter and a final quiz.",
+      "video": "1RMDKzwncSU",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "The riddle"
+       },
+       {
+        "t": 21,
+        "at": "0:21",
+        "name": "The path of the air (respiratory system, cilia)"
+       },
+       {
+        "t": 201,
+        "at": "3:21",
+        "name": "Gas exchange in the alveoli"
+       },
+       {
+        "t": 317,
+        "at": "5:17",
+        "name": "Chest breathing and belly breathing"
+       },
+       {
+        "t": 473,
+        "at": "7:53",
+        "name": "What is in the air we breathe? (rescue breathing, energy)"
+       },
+       {
+        "t": 609,
+        "at": "10:09",
+        "name": "Dangers to the respiratory system"
+       },
+       {
+        "t": 728,
+        "at": "12:08",
+        "name": "Final quiz"
+       },
+       {
+        "t": 835,
+        "at": "13:55",
+        "name": "Your mission"
+       }
+      ],
+      "img": "atmung-t1.jpg",
+      "sheet": {
+       "file": "Breathing-Part1-Worksheets-EN.pdf",
+       "img": "Breathing-Part1-Worksheets-EN.jpg",
+       "pages": 11,
+       "mb": "0.5"
+      }
+     },
+     {
+      "label": "Part 2",
+      "title": "The Heart and Circulation",
+      "blurb": "Can an artery carry oxygen-poor blood? Oxi the red blood cell travels with you through the heart and blood vessels: arteries and veins, the pulmonary and systemic circulation, inside the heart, pulse and sport. With a mini-quiz after every chapter and a final quiz.",
+      "video": null,
+      "chapters": [],
+      "img": "atmung-t2.jpg",
+      "sheet": {
+       "file": "Breathing-Part2-Worksheets-EN.pdf",
+       "img": "Breathing-Part2-Worksheets-EN.jpg",
+       "pages": 11,
+       "mb": "0.5"
+      }
+     }
+    ],
+    "book": {
+     "file": "Breathing-Booklet-EN.pdf",
+     "img": "Breathing-Booklet-EN.jpg",
+     "pages": 40,
+     "mb": "3.1"
+    },
+    "book_a3": {
+     "file": "Breathing-Booklet-EN_Print-A3.pdf",
+     "img": "Breathing-Booklet-EN_Print-A3.jpg",
+     "pages": 20,
+     "mb": "3.2"
+    }
+   }
+  }
+ }
+]

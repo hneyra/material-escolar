@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{%- assign lang = page.lang -%}{%- assign ui = site.data.ui[lang] -%}
+<section class="hero">
+  <h1>{{ ui.h1 }}</h1>
+  <p>{{ ui.lead }}</p>
+</section>
+<ul class="shelf">
+{%- for t in site.data.topics %}
+  <li>
+    <a class="book" style="--c:{{ t.color }};--cd:{{ t.dark }}" href="{{ '/' | append: lang | append: '/' | append: t.slug[lang] | append: '/' | relative_url }}">
+      {% include label.html t=t lang=lang tag="h2" %}
+      <img src="{{ '/assets/img/' | append: t.id | append: '-cover.jpg' | relative_url }}" alt="" width="640" height="640">
+    </a>
+  </li>
+{%- endfor %}
+</ul>
+<section class="how">
+  <h2>{{ ui.how }}</h2>
+  <ol>
+  {%- for s in ui.steps %}
+    <li><h3>{{ s[0] }}</h3><p>{{ s[1] }}</p></li>
+  {%- endfor %}
+  </ol>
+</section>

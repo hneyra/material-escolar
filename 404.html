@@ -1,0 +1,11 @@
+---
+layout: default
+lang: es
+permalink: /404.html
+---
+{%- assign langs = "es,de,en" | split: "," -%}
+<section class="hero">
+{%- for l in langs %}
+<p lang="{{ l }}">{{ site.data.ui[l].notfound }} <a href="{{ '/' | append: l | append: '/' | relative_url }}">{{ site.data.ui[l].gohome }}</a></p>
+{%- endfor %}
+</section>
