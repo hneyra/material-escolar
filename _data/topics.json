@@ -122,7 +122,19 @@
        "mb": "0.7"
       }
      }
-    ]
+    ],
+    "book": {
+     "file": "Esqueleto-Cuaderno-ES-web.pdf",
+     "img": "Esqueleto-Cuaderno-ES-web.jpg",
+     "pages": 28,
+     "mb": "3.1"
+    },
+    "book_a3": {
+     "file": "Esqueleto-Cuaderno-ES-web_Imprimir-A3.pdf",
+     "img": "Esqueleto-Cuaderno-ES-web_Imprimir-A3.jpg",
+     "pages": 14,
+     "mb": "3.1"
+    }
    },
    "de": {
     "parts": [
@@ -226,7 +238,19 @@
        "mb": "0.7"
       }
      }
-    ]
+    ],
+    "book": {
+     "file": "Skelett-Lernheft-DE-web.pdf",
+     "img": "Skelett-Lernheft-DE-web.jpg",
+     "pages": 28,
+     "mb": "3.1"
+    },
+    "book_a3": {
+     "file": "Skelett-Lernheft-DE-web_Druck-A3.pdf",
+     "img": "Skelett-Lernheft-DE-web_Druck-A3.jpg",
+     "pages": 14,
+     "mb": "3.1"
+    }
    },
    "en": {
     "parts": [
@@ -330,7 +354,19 @@
        "mb": "0.7"
       }
      }
-    ]
+    ],
+    "book": {
+     "file": "Skeleton-Booklet-EN-web.pdf",
+     "img": "Skeleton-Booklet-EN-web.jpg",
+     "pages": 28,
+     "mb": "3.1"
+    },
+    "book_a3": {
+     "file": "Skeleton-Booklet-EN-web_Print-A3.pdf",
+     "img": "Skeleton-Booklet-EN-web_Print-A3.jpg",
+     "pages": 14,
+     "mb": "3.1"
+    }
    }
   }
  },
@@ -1306,49 +1342,8 @@
       "label": "Teil 2",
       "title": "Herz und Blutkreislauf",
       "blurb": "Kann in einer Arterie sauerstoffarmes Blut fließen? Oxi, das rote Blutkörperchen, reist mit dir durch Herz und Blutgefäße: Arterien und Venen, Lungen- und Körperkreislauf, das Herz im Längsschnitt, Puls und Sport. Mit Mini-Quiz nach jedem Kapitel und Abschlussquiz.",
-      "video": "KcX7QQvnzQI",
-      "chapters": [
-       {
-        "t": 0,
-        "at": "0:00",
-        "name": "Das Rätsel"
-       },
-       {
-        "t": 23,
-        "at": "0:23",
-        "name": "Ein geschlossenes Netz (Arterien, Venen, Kapillaren)"
-       },
-       {
-        "t": 170,
-        "at": "2:50",
-        "name": "Lungenkreislauf und Körperkreislauf"
-       },
-       {
-        "t": 285,
-        "at": "4:45",
-        "name": "Das Herz als Pumpe (Scheidewand, Vorhöfe, Kammern, Klappen)"
-       },
-       {
-        "t": 402,
-        "at": "6:42",
-        "name": "Das Herz im Längsschnitt"
-       },
-       {
-        "t": 554,
-        "at": "9:14",
-        "name": "Puls und Sport"
-       },
-       {
-        "t": 692,
-        "at": "11:32",
-        "name": "Abschlussquiz"
-       },
-       {
-        "t": 784,
-        "at": "13:04",
-        "name": "Deine Mission"
-       }
-      ],
+      "video": null,
+      "chapters": [],
       "img": "atmung-t2.jpg",
       "sheet": {
        "file": "Atmung-Teil2-Arbeitsblaetter-DE.pdf",
