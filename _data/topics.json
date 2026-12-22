@@ -24,43 +24,43 @@
     "parts": [
      {
       "label": "Parte 1",
-      "title": "Huesos y bóveda del pie",
-      "blurb": "¿Por qué el centro de tu huella mojada queda seco? Huesitos te explica paso a paso todo lo que necesitas saber sobre el esqueleto, los huesos y la bóveda del pie para tu prueba. Con mini-quiz después de cada capítulo y un quiz final.",
-      "video": "0wLB3N2H34c",
+      "title": "Huesos, articulaciones y arcos del pie",
+      "blurb": "Un bebé tiene unos 300 huesos y piezas de cartílago; un adulto, solo 206. ¿Dónde quedaron los demás? ¿Y qué fábrica trabaja día y noche dentro de tus huesos? Huesitos resuelve contigo los dos misterios, con mini-quiz después de cada capítulo y una gran final.",
+      "video": "NyaLA7-sssI",
       "chapters": [
        {
         "t": 0,
         "at": "0:00",
-        "name": "El misterio de la huella"
+        "name": "Dos misterios"
        },
        {
-        "t": 34,
-        "at": "0:34",
-        "name": "¿Qué hace nuestro esqueleto? (sostener, proteger, mover; sus tres partes)"
+        "t": 31,
+        "at": "0:31",
+        "name": "Un esqueleto, tres trabajos (sostener, proteger, mover; articulaciones; tres grupos)"
        },
        {
-        "t": 174,
-        "at": "2:54",
-        "name": "Nombres de los huesos, de la A a la H"
+        "t": 176,
+        "at": "2:56",
+        "name": "Atlas de huesos (los más importantes, de la cabeza a los pies)"
        },
        {
-        "t": 275,
-        "at": "4:35",
-        "name": "¿Cómo está formado un hueso? (periostio, hueso compacto, cavidad medular, médula ósea)"
+        "t": 317,
+        "at": "5:17",
+        "name": "Una mirada dentro del hueso (periostio, hueso compacto, cavidad medular, médula, trabéculas)"
        },
        {
-        "t": 434,
-        "at": "7:14",
-        "name": "¿Por qué el pie tiene una bóveda? (tarso, metatarso, dedos, arcos, pie plano)"
+        "t": 498,
+        "at": "8:18",
+        "name": "El pie, un puente vivo (26 huesos, arco longitudinal y transversal)"
        },
        {
-        "t": 579,
-        "at": "9:39",
+        "t": 628,
+        "at": "10:28",
         "name": "Quiz final"
        },
        {
-        "t": 668,
-        "at": "11:08",
+        "t": 731,
+        "at": "12:11",
         "name": "Tu misión"
        }
       ],
@@ -75,8 +75,8 @@
      {
       "label": "Parte 2",
       "title": "Columna, discos y espalda sana",
-      "blurb": "¿Por qué por la noche mides un poquito menos que por la mañana? Huesitos te explica la columna vertebral, las vértebras y los discos, y cómo sentarte, agacharte y levantar peso sin dañar tu espalda. Con mini-quiz después de cada capítulo y un quiz final.",
-      "video": "1v028u-qM-Y",
+      "blurb": "¿Por qué por la noche mides un poquito menos que por la mañana, y una astronauta en el espacio mide más? Huesitos te muestra la torre de tu espalda: vértebras, discos, médula espinal y cuatro trucos para cada día. Con mini-quiz después de cada capítulo y una gran final.",
+      "video": "7JG0F-qa_hc",
       "chapters": [
        {
         "t": 0,
@@ -84,34 +84,34 @@
         "name": "El misterio de la estatura"
        },
        {
-        "t": 42,
-        "at": "0:42",
-        "name": "La columna vertebral como sostén (forma de doble S, cinco partes)"
+        "t": 36,
+        "at": "0:36",
+        "name": "Una torre con curvas (cinco partes, forma de doble S)"
        },
        {
-        "t": 179,
-        "at": "2:59",
-        "name": "Vértebras y discos (cuerpo vertebral, arco, agujero, médula espinal)"
+        "t": 195,
+        "at": "3:15",
+        "name": "Anillos, canal y cojines (cuerpo, arco y agujero vertebral, médula espinal, discos)"
        },
        {
-        "t": 322,
-        "at": "5:22",
-        "name": "Sentarse, agacharse, levantar"
+        "t": 378,
+        "at": "6:18",
+        "name": "¿Qué le gusta a tu espalda? (cambiar de postura, palancas, levantar bien)"
        },
        {
-        "t": 462,
-        "at": "7:42",
-        "name": "Consejos para la escuela (caja de bebidas, mochila, clase de lectura)"
+        "t": 497,
+        "at": "8:17",
+        "name": "Cuatro trucos para cada día"
        },
        {
-        "t": 562,
-        "at": "9:22",
+        "t": 604,
+        "at": "10:04",
         "name": "Quiz final"
        },
        {
-        "t": 655,
-        "at": "10:55",
-        "name": "¡Ya sabes cuidar tu espalda!"
+        "t": 704,
+        "at": "11:44",
+        "name": "Tu misión"
        }
       ],
       "img": "skelett-s2.jpg",
@@ -140,43 +140,43 @@
     "parts": [
      {
       "label": "Teil 1",
-      "title": "Knochen, Knochenaufbau & Fußgewölbe",
-      "blurb": "Warum bleibt die Mitte deines nassen Fußabdrucks trocken? Knochi erklärt dir Schritt für Schritt alles, was du für den Fragenkatalog „Das menschliche Skelett“ (Stunde 1, Aufgaben 1–20) wissen musst – mit Mini-Quiz nach jedem Kapitel und Abschlussquiz.",
-      "video": "2PM5b45ElyY",
+      "title": "Knochen, Gelenke & Fußgewölbe",
+      "blurb": "Ein Baby hat ungefähr 300 Knochen und Knorpelstücke, ein Erwachsener nur 206. Wo sind die anderen geblieben? Und welche Fabrik arbeitet Tag und Nacht in deinen Knochen? Knochi löst beide Rätsel mit dir – mit Mini-Quiz nach jedem Kapitel und einem großen Finale.",
+      "video": "GhOza4YrDE4",
       "chapters": [
        {
         "t": 0,
         "at": "0:00",
-        "name": "Das Fußabdruck-Rätsel"
+        "name": "Zwei Rätsel"
        },
        {
-        "t": 27,
-        "at": "0:27",
-        "name": "Was leistet unser Skelett? (Stützen, Schützen, Bewegen; Kopf-, Rumpf-, Gliedmaßenskelett)"
+        "t": 31,
+        "at": "0:31",
+        "name": "Ein Skelett, drei Jobs (Stützen, Schützen, Bewegen; Gelenke; drei Knochen-Gruppen)"
        },
        {
-        "t": 147,
-        "at": "2:27",
-        "name": "Knochennamen von A bis H"
+        "t": 164,
+        "at": "2:44",
+        "name": "Knochen-Atlas (die wichtigsten Knochen von Kopf bis Fuß)"
        },
        {
-        "t": 238,
-        "at": "3:58",
-        "name": "Wie ist ein Knochen aufgebaut? (Knochenhaut, Knochenrinde, Markhöhle, Knochenmark)"
+        "t": 290,
+        "at": "4:50",
+        "name": "Ein Blick in den Knochen (Knochenhaut, Knochenrinde, Markhöhle, Knochenmark, Knochenbälkchen)"
        },
        {
-        "t": 391,
-        "at": "6:31",
-        "name": "Warum hat der Fuß ein Gewölbe? (Fußwurzel, Mittelfuß, Zehen, Längs- und Quergewölbe, Plattfuß)"
+        "t": 458,
+        "at": "7:38",
+        "name": "Der Fuß, eine lebende Brücke (26 Knochen, Längs- und Quergewölbe)"
        },
        {
-        "t": 536,
-        "at": "8:56",
+        "t": 587,
+        "at": "9:47",
         "name": "Abschlussquiz"
        },
        {
-        "t": 624,
-        "at": "10:24",
+        "t": 687,
+        "at": "11:27",
         "name": "Deine Mission"
        }
       ],
@@ -191,8 +191,8 @@
      {
       "label": "Teil 2",
       "title": "Wirbelsäule, Bandscheiben & gesunder Rücken",
-      "blurb": "Warum bist du abends ein kleines bisschen kleiner als morgens? Knochi erklärt dir die Wirbelsäule, Wirbel und Bandscheiben – und wie du richtig sitzt, dich bückst und hebst. Alles für den Fragenkatalog „Das menschliche Skelett“ (Stunde 2, Aufgaben 21–40), mit Mini-Quiz nach jedem Kapitel und Abschlussquiz.",
-      "video": "nxVmK8ZCyE0",
+      "blurb": "Warum bist du abends ein kleines bisschen kleiner als morgens – und eine Astronautin im Weltall sogar größer? Knochi zeigt dir den Turm in deinem Rücken: Wirbel, Bandscheiben, Rückenmark und vier Tricks für jeden Tag. Mit Mini-Quiz nach jedem Kapitel und einem großen Finale.",
+      "video": "-O2eNaxcVEA",
       "chapters": [
        {
         "t": 0,
@@ -200,34 +200,34 @@
         "name": "Das Mess-Rätsel"
        },
        {
-        "t": 32,
-        "at": "0:32",
-        "name": "Die Wirbelsäule als Stütze (Doppel-S-Form, fünf Abschnitte)"
+        "t": 34,
+        "at": "0:34",
+        "name": "Ein Turm mit Kurven (fünf Abschnitte, Doppel-S-Form)"
        },
        {
-        "t": 160,
-        "at": "2:40",
-        "name": "Wirbel und Bandscheiben (Wirbelkörper, Wirbelbogen, Wirbelloch, Rückenmark)"
+        "t": 184,
+        "at": "3:04",
+        "name": "Ringe, Kanal und Kissen (Wirbelkörper, Wirbelbogen, Wirbelloch, Rückenmark, Bandscheiben)"
        },
        {
-        "t": 294,
-        "at": "4:54",
-        "name": "Sitzen, bücken, heben"
+        "t": 349,
+        "at": "5:49",
+        "name": "Was mag dein Rücken? (Abwechslung, Hebel, richtig aufheben)"
        },
        {
-        "t": 421,
-        "at": "7:01",
-        "name": "Tipps für den Schulalltag (Getränkekiste, Schulranzen, lange Lesestunde)"
+        "t": 460,
+        "at": "7:40",
+        "name": "Vier Tricks für jeden Tag"
        },
        {
-        "t": 509,
-        "at": "8:29",
+        "t": 558,
+        "at": "9:18",
         "name": "Abschlussquiz"
        },
        {
-        "t": 599,
-        "at": "9:59",
-        "name": "Du bist jetzt Rücken-Profi!"
+        "t": 653,
+        "at": "10:53",
+        "name": "Deine Mission"
        }
       ],
       "img": "skelett-s2.jpg",
@@ -256,43 +256,43 @@
     "parts": [
      {
       "label": "Part 1",
-      "title": "Bones & Foot Arches",
-      "blurb": "Why does the middle of your wet footprint stay dry? Bony walks you step by step through everything you need to know about the skeleton, bones and foot arches for your test. With a mini-quiz after every chapter and a final quiz.",
-      "video": "YqEOxu0y7ls",
+      "title": "Bones, Joints & Foot Arches",
+      "blurb": "A baby has about 300 bones and bits of cartilage, a grown-up only 206. Where did the others go? And which factory works day and night inside your bones? Bony solves both mysteries with you, with a mini quiz after every chapter and a grand final.",
+      "video": "b_-hx6_VJmg",
       "chapters": [
        {
         "t": 0,
         "at": "0:00",
-        "name": "The footprint mystery"
+        "name": "Two mysteries"
        },
        {
-        "t": 33,
-        "at": "0:33",
-        "name": "What does our skeleton do? (support, protect, move; its three parts)"
+        "t": 34,
+        "at": "0:34",
+        "name": "One skeleton, three jobs (hold up, protect, move; joints; three groups of bones)"
        },
        {
-        "t": 158,
-        "at": "2:38",
-        "name": "Bone names from A to H"
+        "t": 174,
+        "at": "2:54",
+        "name": "Bone atlas (the most important bones from head to foot)"
        },
        {
-        "t": 256,
-        "at": "4:16",
-        "name": "How is a bone built? (periosteum, compact bone, marrow cavity, bone marrow)"
+        "t": 311,
+        "at": "5:11",
+        "name": "A look inside a bone (periosteum, compact bone, marrow cavity, bone marrow, trabeculae)"
        },
        {
-        "t": 415,
-        "at": "6:55",
-        "name": "Why does the foot have arches? (tarsals, metatarsals, toes, arches, flat foot)"
+        "t": 484,
+        "at": "8:04",
+        "name": "The foot, a living bridge (26 bones, longitudinal and transverse arch)"
        },
        {
-        "t": 559,
-        "at": "9:19",
+        "t": 620,
+        "at": "10:20",
         "name": "Final quiz"
        },
        {
-        "t": 652,
-        "at": "10:52",
+        "t": 723,
+        "at": "12:03",
         "name": "Your mission"
        }
       ],
@@ -307,8 +307,8 @@
      {
       "label": "Part 2",
       "title": "Spine, Discs & a Healthy Back",
-      "blurb": "Why are you a tiny bit shorter in the evening than in the morning? Bony explains the spine, vertebrae and discs, and how to sit, bend and lift without hurting your back. With a mini-quiz after every chapter and a final quiz.",
-      "video": "KLDaJUXACXQ",
+      "blurb": "Why are you a tiny bit shorter in the evening than in the morning, and an astronaut even taller in space? Bony shows you the tower in your back: vertebrae, discs, spinal cord and four tricks for every day. With a mini quiz after every chapter and a grand final.",
+      "video": "bWkC3HL0qOE",
       "chapters": [
        {
         "t": 0,
@@ -316,34 +316,34 @@
         "name": "The height mystery"
        },
        {
-        "t": 40,
-        "at": "0:40",
-        "name": "The spine as a support (double-S shape, five sections)"
+        "t": 39,
+        "at": "0:39",
+        "name": "A tower with curves (five sections, double-S shape)"
        },
        {
-        "t": 168,
-        "at": "2:48",
-        "name": "Vertebrae and discs (vertebral body, arch, foramen, spinal cord)"
+        "t": 192,
+        "at": "3:12",
+        "name": "Rings, canal and cushions (vertebral body, arch, foramen, spinal cord, discs)"
        },
        {
-        "t": 308,
-        "at": "5:08",
-        "name": "Sitting, bending, lifting"
+        "t": 359,
+        "at": "5:59",
+        "name": "What does your back like? (variety, levers, picking things up)"
        },
        {
-        "t": 439,
-        "at": "7:19",
-        "name": "Tips for school life (drinks crate, school bag, long reading lesson)"
+        "t": 476,
+        "at": "7:56",
+        "name": "Four tricks for every day"
        },
        {
-        "t": 537,
-        "at": "8:57",
+        "t": 582,
+        "at": "9:42",
         "name": "Final quiz"
        },
        {
-        "t": 630,
-        "at": "10:30",
-        "name": "You're a back pro now!"
+        "t": 681,
+        "at": "11:21",
+        "name": "Your mission"
        }
       ],
       "img": "skelett-s2.jpg",
@@ -1257,8 +1257,49 @@
       "label": "Parte 2",
       "title": "El corazón y la circulación",
       "blurb": "¿Puede una arteria llevar sangre pobre en oxígeno? Oxi, el glóbulo rojo, viaja contigo por el corazón y los vasos sanguíneos: arterias y venas, circulación pulmonar y sistémica, el corazón por dentro, pulso y deporte. Con mini quiz después de cada capítulo y un quiz final.",
-      "video": null,
-      "chapters": [],
+      "video": "cRQx5AOcrzA",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "El acertijo"
+       },
+       {
+        "t": 23,
+        "at": "0:23",
+        "name": "Una red cerrada (arterias, venas, capilares)"
+       },
+       {
+        "t": 176,
+        "at": "2:56",
+        "name": "Circulación pulmonar y sistémica"
+       },
+       {
+        "t": 308,
+        "at": "5:08",
+        "name": "El corazón como bomba (tabique, aurículas, ventrículos, válvulas)"
+       },
+       {
+        "t": 432,
+        "at": "7:12",
+        "name": "El corazón por dentro (corte longitudinal)"
+       },
+       {
+        "t": 592,
+        "at": "9:52",
+        "name": "Pulso y deporte"
+       },
+       {
+        "t": 745,
+        "at": "12:25",
+        "name": "Quiz final"
+       },
+       {
+        "t": 840,
+        "at": "14:00",
+        "name": "Tu misión"
+       }
+      ],
       "img": "atmung-t2.jpg",
       "sheet": {
        "file": "Respiracion-Parte2-Fichas-ES.pdf",
@@ -1342,8 +1383,49 @@
       "label": "Teil 2",
       "title": "Herz und Blutkreislauf",
       "blurb": "Kann in einer Arterie sauerstoffarmes Blut fließen? Oxi, das rote Blutkörperchen, reist mit dir durch Herz und Blutgefäße: Arterien und Venen, Lungen- und Körperkreislauf, das Herz im Längsschnitt, Puls und Sport. Mit Mini-Quiz nach jedem Kapitel und Abschlussquiz.",
-      "video": null,
-      "chapters": [],
+      "video": "cZgLN89QlSc",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "Das Rätsel"
+       },
+       {
+        "t": 23,
+        "at": "0:23",
+        "name": "Ein geschlossenes Netz (Arterien, Venen, Kapillaren)"
+       },
+       {
+        "t": 170,
+        "at": "2:50",
+        "name": "Lungenkreislauf und Körperkreislauf"
+       },
+       {
+        "t": 285,
+        "at": "4:45",
+        "name": "Das Herz als Pumpe (Scheidewand, Vorhöfe, Kammern, Klappen)"
+       },
+       {
+        "t": 402,
+        "at": "6:42",
+        "name": "Das Herz im Längsschnitt"
+       },
+       {
+        "t": 554,
+        "at": "9:14",
+        "name": "Puls und Sport"
+       },
+       {
+        "t": 695,
+        "at": "11:35",
+        "name": "Abschlussquiz"
+       },
+       {
+        "t": 787,
+        "at": "13:07",
+        "name": "Deine Mission"
+       }
+      ],
       "img": "atmung-t2.jpg",
       "sheet": {
        "file": "Atmung-Teil2-Arbeitsblaetter-DE.pdf",
@@ -1427,8 +1509,49 @@
       "label": "Part 2",
       "title": "The Heart and Circulation",
       "blurb": "Can an artery carry oxygen-poor blood? Oxi the red blood cell travels with you through the heart and blood vessels: arteries and veins, the pulmonary and systemic circulation, inside the heart, pulse and sport. With a mini-quiz after every chapter and a final quiz.",
-      "video": null,
-      "chapters": [],
+      "video": "BHjDzUbgk1s",
+      "chapters": [
+       {
+        "t": 0,
+        "at": "0:00",
+        "name": "The riddle"
+       },
+       {
+        "t": 23,
+        "at": "0:23",
+        "name": "A closed network (arteries, veins, capillaries)"
+       },
+       {
+        "t": 167,
+        "at": "2:47",
+        "name": "Pulmonary and systemic circulation"
+       },
+       {
+        "t": 296,
+        "at": "4:56",
+        "name": "The heart as a pump (septum, atria, ventricles, valves)"
+       },
+       {
+        "t": 417,
+        "at": "6:57",
+        "name": "Inside the heart (longitudinal section)"
+       },
+       {
+        "t": 571,
+        "at": "9:31",
+        "name": "Pulse and sport"
+       },
+       {
+        "t": 723,
+        "at": "12:03",
+        "name": "Final quiz"
+       },
+       {
+        "t": 819,
+        "at": "13:39",
+        "name": "Your mission"
+       }
+      ],
       "img": "atmung-t2.jpg",
       "sheet": {
        "file": "Breathing-Part2-Worksheets-EN.pdf",
